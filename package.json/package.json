@@ -1,0 +1,8 @@
+{
+  "name": "dwms-feature-16-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
